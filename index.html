@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Satriahd · image upscaler</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="app-header">
+            <span class="logo">SATRIAHD</span>
+        </div>
+        <div class="input-area">
+            <div class="input-label">
+                <i class="fas fa-link"></i> MASUKAN URL GAMBAR
+            </div>
+            <div class="url-input-wrapper">
+                <i class="fas fa-image"></i>
+                <input type="url" id="imageUrl" placeholder="https://files.catbox.moe/3crnsx.webp" autocomplete="off">
+            </div>
+            <button id="processBtn" class="process-btn">
+                <i class="fas fa-arrow-up"></i> UPSACLE
+            </button>
+        </div>
+        <div id="loadingSection" class="loading-indicator hidden">
+            <div class="spinner"></div>
+            <div class="loading-text">PROSES UPSACLE</div>
+            <div style="font-family: 'Space Mono'; margin-top: 8px;">tunggu sebentar...</div>
+        </div>
+        <div id="resultSection" class="hidden">
+            <div class="result-container">
+                <img id="upscaledImage" class="upscaled-img" src="" alt="Upscaled">
+                <div id="urlResultDisplay" class="url-result-box"></div>
+                <a id="downloadLink" class="download-btn" download="satriahd-upscale.jpg">
+                    <i class="fas fa-download"></i> DOWNLOAD
+                </a>
+            </div>
+        </div>
+        <div id="errorSection" class="hidden">
+            <div class="error-message">
+                <i class="fas fa-circle-exclamation"></i> 
+                <span id="errorText">gagal</span>
+            </div>
+        </div>
+        <div class="powered">Satriadevs</div>
+    </div>
+    <div class="footer">SATRIADEVS</div>
+    <script src="script.js"></script>
+</body>
+</html>
